@@ -1,0 +1,7 @@
+2025/09/14-20:55:21.007070 7f618effd6c0 Recovering log #44
+2025/09/14-20:55:21.281199 7f618effd6c0 Delete type=3 #42
+2025/09/14-20:55:21.281289 7f618effd6c0 Delete type=0 #44
+2025/09/14-21:24:40.841745 7f5c717e76c0 Level-0 table #49: started
+2025/09/14-21:24:40.872720 7f5c717e76c0 Level-0 table #49: 16546 bytes OK
+2025/09/14-21:24:40.936631 7f5c717e76c0 Delete type=0 #47
+2025/09/14-21:24:41.107800 7f5c717e76c0 Manual compaction at level-0 from '!folders!2Gm4eTuj7FPIV62D' @ 72057594037927935 : 1 .. '!macros!xAAReGNvzTBXVgrN' @ 0 : 0; will stop at (end)
